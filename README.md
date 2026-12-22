@@ -1,6 +1,6 @@
 # API de Controle de Estoque e Vendas
 
-![CI](https://github.com/manoelrogildo/api-estoque-vendas/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/rogildomartins/api-estoque-vendas/actions/workflows/ci.yml/badge.svg)](https://github.com/rogildomartins/api-estoque-vendas/actions/workflows/ci.yml)
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1-brightgreen)
 
